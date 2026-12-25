@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+    <!--
+      STATIC FALLBACK for "/" only. Must match page(defaultLanguage, "") in
+      src/seo/pages.ts (title, description, canonical, home OG card).
+      prerender.mjs replaces these managed tags for every generated page.
+      Replace all __PLACEHOLDERS__ and add the project's existing icons,
+      theme-color tags, preconnects and theme initialization script.
+    -->
+    <title>__HOME_TITLE__ | __BRAND__</title>
+    <meta name="description" content="__HOME_DESCRIPTION__" />
+    <meta name="author" content="__PUBLISHER__" />
+    <meta name="application-name" content="__BRAND__" />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="canonical" href="https://__DOMAIN__/" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+
+    <!-- Fallback social tags; runtime/prerender writes the complete set. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="__BRAND__" />
+    <meta property="og:title" content="__HOME_TITLE__ | __BRAND__" />
+    <meta property="og:description" content="__HOME_DESCRIPTION__" />
+    <meta property="og:url" content="https://__DOMAIN__/" />
+    <meta property="og:image" content="https://__DOMAIN__/images/og/home.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://__DOMAIN__/images/og/home.jpg" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
